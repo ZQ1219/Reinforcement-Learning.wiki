@@ -3,7 +3,7 @@
 1、监督学习  
 2、非监督学习  
 3、强化学习  
-![](强化学习)  
+![](https://github.com/ZQ1219/Reinforcement-Learning/blob/ZQ1219-RL/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%88%86%E6%94%AF.png?raw=true)  
 
 ## 二、强化学习
 ### 强化学习和其它机器学习类型的区别是什么？
